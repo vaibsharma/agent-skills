@@ -18,3 +18,7 @@ ln -s "$PWD/skills/socratic-tutor" ~/.claude/skills/socratic-tutor
 ```
 
 Then run `/socratic-tutor <topic>` in Claude Code.
+
+## Credits
+
+`socratic-tutor` was written by Jane Street and comes from [janestreet/agent_skills](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md). The copy here has formatting changes only. It is used under the MIT License, copyright (c) 2026 Jane Street Group, LLC; see [the license](skills/socratic-tutor/LICENSE.md).
